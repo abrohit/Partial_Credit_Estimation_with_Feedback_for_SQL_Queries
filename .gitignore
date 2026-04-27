@@ -1,0 +1,6 @@
+.env
+__pycache__/
+venv/
+all_contexts/
+*.log
+batch_cache/
